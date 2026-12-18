@@ -1,0 +1,7 @@
+{
+  "height": 256, "width": 512,
+  "batch_size": 4, "epochs": 20,
+  "lr": 0.0005, "positive_weight": 6,
+  "seed": 42, "threads": 4,
+  "imagenet": true, "augment": true
+}
